@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  dashboard-sqdc:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dashboard-sqdc
+    ports:
+      - "3003:3001"
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - ./database:/app/database
+    restart: unless-stopped
+    networks:
+      - default
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3001/api/categories"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s

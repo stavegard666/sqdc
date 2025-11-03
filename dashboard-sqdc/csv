@@ -1,0 +1,27 @@
+Catégorie,KPI (Indicateur),Objectif,Formule de Calcul,Fréquence,Priorité,Unité
+MAINTENANCE,Temps Moyen Entre Pannes (MTBF),Mesurer la fiabilité des équipements et tendance vers pannes,"Temps Total de Fonctionnement / Nombre Total de Pannes",Temps réel,MAINTENANCE,heures
+MAINTENANCE,Temps Moyen de Réparation (MTTR),Identifier patterns de réparation lents et optimiser interventions,"Temps Total de Réparation / Nombre Total de Pannes",Temps réel,MAINTENANCE,heures
+MAINTENANCE,Ratio Maintenance Préventive / Corrective,Évaluer efficacité stratégie maintenance et prédire besoin MP,"Heures MP / Heures MC",Hebdomadaire,MAINTENANCE,%
+PRÉDICTION,Variance des Défauts (Écart Type DPU),Détecter instabilités processus avant défaillance critique,"Écart Type DPU sur période glissante (7 jours)",Temps réel,PRÉDICTION,défauts/unité
+MAINTENANCE,Taux d'Achèvement du Plan Préventif,Mesurer compliance maintenance et risques de pannes,"(Tâches MP Terminées / Tâches MP Planifiées) × 100",Hebdomadaire,MAINTENANCE,%
+PRÉDICTION,Écart Temps Cycle Réel vs Planifié,Détecter dérives du processus indicatrices d'usure équipements,"|TC Réel - TC Planifié| / TC Planifié × 100",Temps réel,PRÉDICTION,%
+PRÉDICTION,Évolution Consommation Énergétique/Unité,Identifier anomalies énergétiques (friction surcharge),"Consommation Énergétique Totale / Nombre d'Unités Produites",Temps réel,PRÉDICTION,kWh/unité
+DÉLAIS / LIVRAISON,Efficacité Globale de l'Équipement (OEE),Mesurer efficacité combinée et identifier levier d'optimisation,"Disponibilité × Performance × Qualité",Temps réel,DÉLAIS / LIVRAISON,%
+QUALITÉ,Taux de Rendement Synthétique (TRS),Suivre rendement global pour optimisation flux,"Nb pièces bonnes × Temps cycle / Temps d'ouverture",Temps réel,QUALITÉ,%
+QUALITÉ,Nombre de Défauts par Unité (DPU),Mesurer qualité et identifier causes de rebut pour optimisation,"Nombre Total de Défauts Trouvés / Nombre Total d'Unités Inspectées",Temps réel,QUALITÉ,défauts/unité
+QUALITÉ,Taux de Rebut (Scrap Rate),Mesurer perte qualité et coût d'optimisation nécessaire,"(Nombre d'Unités Rebutées / Nombre Total d'Unités Produites) × 100",Temps réel,QUALITÉ,%
+OPTIMISATION,Taux de Changements (Changeover Rate),Optimiser temps entre lots et réduire coûts setup,"Temps Total Changements / Nombre de Changements",Temps réel,OPTIMISATION,minutes/changement
+OPTIMISATION,Taux d'Utilisation des Ressources,Identifier goulots d'étranglement et opportunités capacité,"Heures Utilisées / Heures Disponibles × 100",Temps réel,OPTIMISATION,%
+COÛT,Coût de Non-Qualité (CNQ),Quantifier impact économique défauts pour ROI optimisation,"Coût des Rebuts + Coût des Retouches + Retours clients",Hebdomadaire,COÛT,€
+COÛT,Coût par Unité (CPU) - Trend,Suivre évolution coûts et impact optimisations déployées,"Coût Total de Production / Nombre Total d'Unités Produites",Hebdomadaire,COÛT,€/unité
+DÉLAIS / LIVRAISON,Temps de Cycle (TC),Synchroniser modèle DT avec réalité production,"Temps Total de Production / Nombre Total d'Unités Produites",Temps réel,DÉLAIS / LIVRAISON,secondes/unité
+DÉLAIS / LIVRAISON,Temps d'Arrêt Imprévu (Downtime),Calibrer disponibilité DT et alertes prédictives,"Somme des Périodes d'Arrêt Non Planifiées",Temps réel,DÉLAIS / LIVRAISON,minutes
+SÉCURITÉ,Taux de Fréquence (TF),Mesurer la fréquence des accidents avec arrêt.,"(Nombre d’Accidents avec Arret / Nombre d’Heures Travaillees) × 1000000",Mensuel,SÉCURITÉ,TF
+SÉCURITÉ,Nombre d'Incidents/Near Miss,Évaluer la culture de sécurité et la proactivité.,"Compte des rapports d’incidents (sans blessure/dommage)",Hebdomadaire,SÉCURITÉ,nombre
+SÉCURITÉ,Taux de Conformité aux Audits,Mesurer le respect des procédures de sécurité.,"(Points de Controle Conformites / Total Points de Controle) × 100",Trimestriel,SÉCURITÉ,%
+QUALITÉ,Taux de Retouche (Rework Rate),Mesurer le pourcentage d'unités nécessitant une reprise.,"(Nombre d’Unites Retouchees / Nombre Total d’Unites Produites) × 100",Temps réel,QUALITÉ,%
+QUALITÉ,Taux de Retours Clients,Mesurer l'impact de la non-qualité chez le client.,"(Nombre d’Unites Retournees / Nombre Total d’Unites Vendues) × 100",Mensuel,QUALITÉ,%
+DÉLAIS / LIVRAISON,Taux de Respect du Plan (Schedule Adherence),Mesurer la capacité à atteindre le volume planifié.,"(Quantite Reellement Produite / Quantite Planifiee) × 100",Journalier,DÉLAIS / LIVRAISON,%
+DÉLAIS / LIVRAISON,Tack Time (TT),Définit le rythme de production nécessaire pour la demande client.,"Temps de production / Nombre de pièces demandées",Statique,DÉLAIS / LIVRAISON,secondes/unité
+COÛT,Productivité de la Main-d'œuvre,Mesurer l'efficacité de l'équipe d'assemblage.,"Nombre d’Unites Produites / Total Heures Main-d’œuvre Directe",Hebdomadaire,COÛT,unités/heure
+MAINTENANCE,Coût de Maintenance par Unité Produite,Relier les dépenses de maintenance à la production.,"Couts Totaux de Maintenance / Nombre Total d’Unites Produites",Hebdomadaire,MAINTENANCE,€/unité
